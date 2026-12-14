@@ -11,8 +11,8 @@ BF-1200 是一套以 1200 m³ 级高炉为对象的高炉工艺概念设计成�
 | --- | --- |
 | **图文下载页（推荐）** | [打开 GitHub Pages 下载页](https://horroridiot.github.io/bf1200-blast-furnace-design/) |
 | **直接下载完整成果包** | [BF1200_BlastFurnace_Design.zip](https://horroridiot.github.io/bf1200-blast-furnace-design/BF1200_BlastFurnace_Design.zip)（约 1.05 MB，9 个文件） |
-| **备用下载地址** | [从 GitHub 仓库直接获取 ZIP](https://github.com/horroridiot/bf1200-blast-furnace-design/raw/main/BF1200_BlastFurnace_Design.zip) |
 | **二维 PDF 预览** | [BF1200_2D_General_Arrangement.pdf](https://horroridiot.github.io/bf1200-blast-furnace-design/BF1200_2D_General_Arrangement.pdf) |
+| **源码仓库** | [horroridiot/bf1200-blast-furnace-design](https://github.com/horroridiot/bf1200-blast-furnace-design) |
 
 ZIP SHA-256：`52e1fdba543d7bfebd96f745ddb66270c1d37c35e6eadc2f07e0d6a71c354970`
 
